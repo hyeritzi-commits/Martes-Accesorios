@@ -1,0 +1,202 @@
+<html>
+    <title>Medios de contacto</title>
+    <body bgcolor="#F7F4F2">
+      <section style="background-color:#C8947C">
+    <center>
+    <h3><p style="color: azure;">Cotizaciones</h3>
+    </center>
+</section>  
+ <form action="/procesar-registro" method="POST">
+        <table border="0" style="width:100%; border-collapse: separate; border-spacing: 40px 0;">
+            <tr>
+                <td style="width: 35%; vertical-align: top;">
+                    <h2>Datos Personales</h2>
+                    
+                    <p>
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" size="30" required>
+                    </p>
+                    <p>
+                        <label for="apellidoP">Apellidos:</label>
+                        <input type="text" id="apellidoP" name="apellidoP" size="30" required>
+                    </p>
+                    
+                    <h3>Fecha De Nacimiento</h3>
+                    <label for="dia">Día:</label>
+                    <input type="number" id="dia" name="dia" size="5" min="1" max="31" required>
+                    <br>
+                     <p>
+                        <label for="mes">Mes:</label>
+                        <select id="mes" name="mes">
+            
+                            <option value="enero">Enero</option>
+                            <option value="febrero">Febrero</option>
+                            <option value="marzo">Marzo</option>
+                            <option value="abril">Abril</option>
+                            <option value="mayo">Mayo</option>
+                            <option value="junio">Junio</option>
+                            <option value="julio">Julio</option>
+                            <option value="agosto">Agosto</option>
+                            <option value="septiembre">Septiembre</option>
+                            <option value="octubre">Octubre</option>
+                            <option value="noviembre">Noviembre</option>
+                            <option value="diciembre">Diciembre</option>
+                        </select>
+                    </p>
+                    <br>
+                    <label for="anio">Año:</label>
+                    <input type="number" id="anio" name="anio" size="5" min="1900" max="2025" required>
+                    
+                    <h2>Datos De Envio</h2>
+                   <p>
+                        <label for="pwd">Numero de telefono:</label>
+                        <input type="password" id="pwd" name="pwd" size="20" maxlength="10" required>
+                    </p>
+                    <p>
+                        <label for="localidad">Localidad:</label>
+                
+                        <select name="ubicacion_extra" id="ubicacion_extra">
+                            <option value="CDMX">CDMX</option>
+                            <option value="EdoMex">Edo. Mex.</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="cp">CP</label>
+                        <input type="text" id="cp" name="cp" size="5" required>
+                    </p>
+                    <p>
+                        <label for="calle">Calle:</label>
+                        <input type="text" id="calle" name="calle" size="30" required>
+                    </p>
+                </td>
+
+                <td style="width: 40%; vertical-align: top;">
+                    <h2>Datos del Pedido</h2>
+
+                    <p>
+                        <label for="unidad">Accesorio:</label>
+                        <select id="unidad" name="unidad">
+                            <option value="Aretes">Aretes</option>
+                            <option value="Collares">Collares</option>
+                            <option value="Anillos">Anillos</option>
+                            <option value="Pulseras">Pulseras</option>
+                            
+                        </select>
+                    </p>
+                  
+                    <p>
+                        <label for="temporada">Coleccion:</label>
+                        <input type="text" id="temporada" name="temporada" size="30">
+                    </p>
+                    
+                    <h3>Material</h3>
+                    <p>
+                        <input type="radio" id="tipoA" name="tipo" value="chaquira">
+                        <label for="tipoA">Chaquira</label>
+                        <br>
+                        <input type="radio" id="tipoE" name="tipo" value="Porcelana">
+                        <label for="tipoE">Porcelana</label>
+                        <br>
+                        <input type="radio" id="tipoAc" name="tipo" value="Cuentas">
+                        <label for="tipoAc">Cuentas</label>
+                    </p>
+                    
+                    <h3>Cantidad</h3>
+                    <p>
+                        <input type="checkbox" id="servBib" name="servicios_gratis[]" value="biblioteca">
+                        <label for="servBib">1 pieza</label>
+                        <br>
+                        <input type="checkbox" id="servElab" name="servicios_gratis[]" value="elab_doc">
+                        <label for="servElab">5 piezas</label>
+                        <br>
+                        <input type="checkbox" id="lib" name="servicios_gratis[]" value="libreria">
+                        <label for="lib">10 piezas</label>
+                        <br>
+                       
+                    </p>
+                    
+                        
+                    <h2>Especificaciones de un accesorio</h2>
+                    <textarea id="comentarios" name="comentarios" rows="10" cols="30"></textarea>
+                    <p>
+                        <button type="submit" name="enviar" style="background-color:#9d845e">Enviar</button>
+                        
+                    </p>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+      
+      
+      <section style="background-color:#C8947C">
+    <center>
+    <h3><p style="color: azure;">Medios de Contato</h3>
+    </center>
+</section>
+      <center>
+         <table border="0">
+          
+            <tr>
+                
+                <td colspan="3"> <b><center></center></b> </td>
+                
+            </tr>
+            <tr>
+                <td> 
+                
+<a href="https://www.instagram.com/m_artes.accesorios?igsh=MXgwODN5aGw4bnl5MQ==" target="_blank">
+  <img src="instagram.png" height="100" width="100" alt="Síguenos en Instagram">
+</a> </td>
+
+
+                <td> <b><a href="mailto:m.artesaaccesorios@gmail.com">
+  <img src="gmail.png" height="100" width="100" halt="Hacer Pedido por Correo">
+</a> </b></td>
+
+
+
+
+
+                <td> <b><a href="https://wa.me/qr/DFYMUMWX6NC7B1" target="_blank">
+  <img src="watss.png" height="100" width="100" alt="Escríbenos por WhatsApp M.Artes Accesorios">
+</a></b></td> 
+            </tr>
+         </table>
+    
+            <footer style="background-color:#C8947C; text-align: center; padding: 10px; font-family: Arial, sans-serif;">
+  <p style="margin: 0; color: azure">
+    By: <strong>Yeritzi Daniela Flores  Hernandez</strong> 
+    &nbsp;&nbsp;|&nbsp;&nbsp;
+    
+  </p>
+</footer>
+    
+    
+    
+          </body>
+</html>
